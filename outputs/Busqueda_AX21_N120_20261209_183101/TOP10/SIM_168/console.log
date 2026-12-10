@@ -1,0 +1,364 @@
+================================
+THERMAL CONDUCTIVITY MODEL
+================================
+Model: zs
+Solid effective conductivity: 0.280886130651593
+Gas effective conductivity: 0.08605793124498207
+Total effective conductivity: 0.3669440618965751
+Conductivity factor: 0.8525651995738268
+
+================================
+SELECTED SIMULATION CASE
+================================
+Case: ax21
+Tank volume: 0.0024946 m³
+Tank length: 0.4 m
+Tank radius: 0.04455490551202202 m
+Adsorbent mass: 0.671 kg
+Particle density: 517.6 kg/m³
+Bed density: 268.98099895774874 kg/m³
+Bed porosity: 0.49
+Particle diameter: 0.002 m
+Solid thermal conductivity: 0.646 W/m/K
+Solid heat capacity: 825.0 J/kg/K
+Initial temperature: 281.0 K
+Coolant temperature: 282.5 K
+Inlet temperature: 297.6 K
+Initial pressure: 33000.0 Pa
+Mass flow rate: 2.023e-5 kg/s
+Charging time: 1042.0 s
+MDA n_max: 71.6
+MDA p_0: 1.47e9
+MDA alpha: 3080.0
+MDA beta: 18.9
+Mass consistency error: 1.8607258420268138 %
+================================
+
+================================
+GAS ENERGY MODEL
+================================
+Energy model: original
+Pressure work enabled: false
+Gas thermal capacity basis: cv
+================================
+
+================================
+PRESSURE CLOSURE MODEL
+================================
+Pressure closure: local
+================================
+
+================================
+ADVECTIVE TRANSPORT MODEL
+================================
+Advection model: none
+================================
+
+================================
+HYDROGEN EQUATION OF STATE
+================================
+EOS model: real
+================================
+Requested radial spacing: 0.0003744
+Actual radial spacing: 0.0003744109706892607
+Number of radial nodes: 120
+Number of state variables: 483
+Differential variables: 239
+Algebraic variables: 244
+Initial pressure: 33000.0
+Initial gas density: 0.028469466285421706
+Initial adsorption: 0.009939043824520044
+
+================================
+YAGI-KUNII WALL MODEL
+================================
+Reynolds: 0.7543736330939947
+Prandtl: 0.6136893203883496
+Tank to particle diameter ratio: 44.55490551202202
+Solid contact coefficient: 198.3366586037772 W/m²/K
+Gas contact coefficient: 63.06311492988155 W/m²/K
+Total contact coefficient: 261.39977353365873 W/m²/K
+================================
+
+================================
+BED-WALL THERMAL RESISTANCE
+================================
+Wall model: yagi_kunii
+Solid contact factor: 1.0
+Gas contact factor: 1.0
+Solid contact coefficient: 198.3366586037772 W/m²/K
+Gas contact coefficient: 63.06311492988155 W/m²/K
+Effective h_sw: 190.9165971036675 W/m²/K
+Effective h_gw: 60.61811924258447 W/m²/K
+Total wall coefficient: 251.53471634625197 W/m²/K
+Solid Robin coefficient: 0.5089697257493924
+Gas Robin coefficient: 0.5274607125370977
+================================
+Initial pressure rate: 12796.61466931918 Pa/s
+Initial solid centre rate: 0.07096920758505151 K/s
+Initial gas centre rate: 13.997938529598764 K/s
+Initial wall temperature rate: 0.003763091142970397 K/s
+Initial average density rate: 0.009621297474670788
+Initial pressure work: 0.0 W/m³
+Initial total pressure power: 0.0 W
+Initial mass residual: 0.0
+Initial solid energy residual: 1.8189894035458565e-12
+Initial gas energy residual: 0.0
+Initial pressure residual: -7.275957614183426e-12
+Initial condition tests passed.
+
+================================
+INTERPHASE HEAT TRANSFER
+================================
+Correlation: gunn
+Reynolds: 0.7543736330939947
+Prandtl: 0.6136893203883496
+Nusselt: 5.4646522520125105
+Particle diameter: 0.002 m
+h_gs: 562.8591819572886 W/m²/K
+a_gs: 1530.0 m²/m³
+Original H_gs: 861174.5483946515 W/m³/K
+H_factor: 1.0
+Effective H_gs: 733376.4998571065 W/m³/K
+Particle Biot number: 0.29043301442584546
+================================
+
+================================
+INTRAPARTICLE THERMAL RESISTANCE
+================================
+Resistance model: internal
+Particle conductivity: 0.646 W/m/K
+Original h_gs: 562.8591819572886 W/m²/K
+Effective h_gs: 479.33104565823953 W/m²/K
+Original H_gs: 861174.5483946515 W/m³/K
+Effective H_gs before H_factor: 733376.4998571065 W/m³/K
+Final H_gs: 733376.4998571065 W/m³/K
+Resistance reduction (%): 14.839970453815464
+External Biot number: 0.29043301442584546
+================================
+
+====================================
+COMPLETE LTNE MODEL VERIFICATION
+====================================
+Number of equations: 483
+H_gs: 733376.4998571065
+Maximum solid residual: 8.526512829121202e-14
+Maximum gas residual: 8.526512829121202e-14
+Maximum adsorption residual: 0.0
+Mass balance residual: 0.0
+Pressure residual: -7.275957614183426e-12
+Maximum local density residual: 0.0
+Wall energy residual: 0.0
+Maximum absolute DAE residual: 7.275957614183426e-12
+Initial DAE consistency tests passed.
+Algebraic derivative dependence: 0.0
+Algebraic derivative tests passed.
+All complete LTNE model tests passed.
+
+Selected case: ax21
+Simulation time: 1042.0 s
+
+Starting LTNE simulation...
+Relative tolerance: 1.0e-8
+Absolute tolerance: 1.0e-10
+
+================================
+DAE DERIVATIVE STORAGE
+================================
+Saved times: 1302
+Saved states: 1302
+Saved derivatives: 1302
+Derivative storage: PASSED
+================================
+Computational time: 5.1133997 seconds
+Solver return code: Success
+Final simulation time: 1042.0
+Saved time points: 1302
+
+====================================
+LTNE SIMULATION RESULTS
+====================================
+Final time: 1042.0 s
+Initial pressure: 33000.0 Pa
+Final pressure: 9.390541521274442e6 Pa
+Final solid average temperature: 295.41119144398084 K
+Final gas average temperature: 295.40823058506066 K
+Final wall temperature: 287.83690423055333 K
+Final average adsorption: 9.197980540818177 mol/kg
+Maximum local temperature difference: 0.009200950618833303 K
+Time of maximum temperature difference: 461.0 s
+Radial position of maximum difference: 44.55490551202202 mm
+Final average temperature difference: 0.002960858920175724 K
+Initial hydrogen mass: 0.04799384110522914 g
+Final hydrogen mass: 21.12765412371389 g
+Expected final hydrogen mass: 21.12765384110523 g
+Maximum mass conservation error: 3.316422865495827e-10 kg
+Maximum density closure error: 1.6713454353833868e-7 kg/m³
+====================================
+Simulation completed.
+
+ADDITIONAL LTNE INDICATORS
+Maximum average temperature difference: 0.0031726473124535914 K
+Time of maximum average difference: 640.0 s
+Maximum gas temperature: 302.01972743568473 K
+Maximum solid temperature: 302.0235145692079 K
+Relative mass conservation error: 1.5732810042931562e-6 %
+
+SPATIAL THERMAL INDICATORS
+Maximum solid radial temperature spread: 13.699275429884835 K
+Maximum gas radial temperature spread: 13.704526670956511 K
+Final solid centre-to-wall difference: 13.236751808840324 K
+Final gas centre-to-wall difference: 13.241541445473388 K
+Final solid centre temperature: 301.9669784882582 K
+Final gas centre temperature: 301.9632767575842 K
+Final solid boundary temperature: 288.73022667941785 K
+Final gas boundary temperature: 288.7217353121108 K
+
+ADDITIONAL MASS CONSERVATION CHECK
+Maximum local-density mass error: 5.355184178046368e-10 kg
+Relative local-density mass error: 2.5404509266498455e-6 %
+Summary exported to: C:\Users\joako\Downloads\HydrogenAdsorption.jl-main\HydrogenAdsorption.jl-main\HydrogenAdsorption_LTNE\outputs\Busqueda_AX21_N120_20261209_183101\_candidate_SIM_168\LTNE_ax21_1042.0s_tol_1.0e-8_N120_H1.0_Kzs_HTgunn_Eoriginal_Rinternal_Wyagi_kunii_PClocal_ADVnone_EOSreal_summary.csv
+Radial profiles exported to: C:\Users\joako\Downloads\HydrogenAdsorption.jl-main\HydrogenAdsorption.jl-main\HydrogenAdsorption_LTNE\outputs\Busqueda_AX21_N120_20261209_183101\_candidate_SIM_168\LTNE_ax21_1042.0s_tol_1.0e-8_N120_H1.0_Kzs_HTgunn_Eoriginal_Rinternal_Wyagi_kunii_PClocal_ADVnone_EOSreal_profiles.csv
+Export completed.
+
+================================
+REAL GAS INDICATORS
+================================
+Initial Z: 1.0002009417210533
+Final minimum Z: 1.0558617907179608
+Final maximum Z: 1.0576002245913874
+================================
+
+================================
+ENERGY DIAGNOSTICS
+================================
+Total nodal volume: 0.0024946 m³
+Minimum node volume: 4.403996892874796e-8 m³
+Maximum node volume: 4.157373066873814e-5 m³
+
+FINAL THERMAL POWERS [W]
+residual_wall_s: 6.725286993969348e-12
+residual_wall_g: -1.4077627952246985e-12
+Q_ads: 24.392433338557733
+Q_gs: 5.416680491546609
+Q_s_to_g: 5.416680491546609
+Q_g_to_s: 0.0
+Q_flow: 0.651721062291445
+Q_adv: 0.0
+Q_cond_s: -18.959337747173098
+Q_cond_g: -5.9232249764611975
+Q_sw: 19.09797495029756
+Q_gw: 6.006178210564306
+Q_amb: 23.271835594742356
+Q_store_s: -0.0536484417283334
+Q_store_g: -0.006628778755477731
+Q_store_w: 1.8323170237608597
+Q_pressure_est: 12.6562453059948
+Q_pressure_used: 0.0
+residual_cond_s: 0.13863720312446048
+residual_cond_g: 0.08295323410310829
+residual_energy: -0.0002790028297710023
+
+CUMULATIVE ENERGY [J]
+residual_wall_s: 4.7942977611907375e-9
+residual_wall_g: 5.45427226274806e-10
+Q_ads: 32775.06377453837
+Q_gs: 4915.570091095964
+Q_s_to_g: 5065.34104442331
+Q_g_to_s: 149.7709533273466
+Q_flow: 1563.4353005952592
+Q_adv: 0.0
+Q_cond_s: -19405.439038599
+Q_cond_g: -6061.742062866749
+Q_sw: 19580.846028548443
+Q_gw: 6156.422434437238
+Q_amb: 13853.717807221627
+Q_store_s: 8347.008497993342
+Q_store_g: 252.64148761754527
+Q_store_w: 11883.545340181454
+Q_pressure_est: 11438.239153231316
+Q_pressure_used: 0.0
+residual_cond_s: 175.40698994943864
+residual_cond_g: 94.68037157049008
+residual_energy: -1.5859421196677366
+
+Maximum energy balance residual: 0.05156752662627273 W
+
+Energy exported to: C:\Users\joako\Downloads\HydrogenAdsorption.jl-main\HydrogenAdsorption.jl-main\HydrogenAdsorption_LTNE\outputs\Busqueda_AX21_N120_20261209_183101\_candidate_SIM_168\LTNE_ax21_1042.0s_tol_1.0e-8_N120_H1.0_Kzs_HTgunn_Eoriginal_Rinternal_Wyagi_kunii_PClocal_ADVnone_EOSreal_energy.csv
+Energy profiles exported to: C:\Users\joako\Downloads\HydrogenAdsorption.jl-main\HydrogenAdsorption.jl-main\HydrogenAdsorption_LTNE\outputs\Busqueda_AX21_N120_20261209_183101\_candidate_SIM_168\LTNE_ax21_1042.0s_tol_1.0e-8_N120_H1.0_Kzs_HTgunn_Eoriginal_Rinternal_Wyagi_kunii_PClocal_ADVnone_EOSreal_energy_profiles.csv
+================================
+
+Generating LTNE plots...
+
+All plots generated successfully.
+Plot directory: C:\Users\joako\Downloads\HydrogenAdsorption.jl-main\HydrogenAdsorption.jl-main\HydrogenAdsorption_LTNE\outputs\Busqueda_AX21_N120_20261209_183101\_candidate_SIM_168\LTNE_ax21_1042.0s_tol_1.0e-8_N120_H1.0_Kzs_HTgunn_Eoriginal_Rinternal_Wyagi_kunii_PClocal_ADVnone_EOSreal_plots
+
+================================
+AUTOMATIC AX21 VALIDATION
+================================
+
+LTNE - P
+RMSE: 0.20182972443491456 MPa
+MAE: 0.1798281819053046 MPa
+MAPE: 5.747102339347106 %
+Bias: 0.1798281819053046 MPa
+Points: 6
+
+Huerta_LTE - P
+RMSE: 0.09424831670476543 MPa
+MAE: 0.0750272065739338 MPa
+MAPE: 3.9882232895405614 %
+Bias: 0.0750272065739338 MPa
+Points: 6
+
+LTNE - T_center
+RMSE: 2.4792001438607767 K
+MAE: 1.9895050145636617 K
+MAPE: 0.6613190003421361 %
+Bias: -0.8502623426541712 K
+Points: 6
+
+Huerta_LTE - T_center
+RMSE: 4.064117250954877 K
+MAE: 3.392890735815248 K
+MAPE: 1.12157042217428 %
+Bias: -2.553628132388212 K
+Points: 6
+
+LTNE - T_middle
+RMSE: 1.7591351039097722 K
+MAE: 1.4217016702775236 K
+MAPE: 0.4770322564883669 %
+Bias: -0.7099720586487877 K
+Points: 6
+
+Huerta_LTE - T_middle
+RMSE: 3.15709528664265 K
+MAE: 2.6159607828201388 K
+MAPE: 0.873769283117051 %
+Bias: -2.2135390554842047 K
+Points: 6
+
+LTNE - T_wall
+RMSE: 0.7526346712691405 K
+MAE: 0.5959368708581868 K
+MAPE: 0.20842258207017053 %
+Bias: 0.3800299053946219 K
+Points: 6
+
+Huerta_LTE - T_wall
+RMSE: 0.823155455120956 K
+MAE: 0.6608503714980903 K
+MAPE: 0.23102727766283263 %
+Bias: 0.5286553817218665 K
+Points: 6
+
+================================
+GLOBAL THERMAL VALIDATION
+================================
+Huerta RMSE: 3.00898014736697 K
+LTNE RMSE: 1.8080789635709449 K
+Improvement: 39.91057185428366 %
+================================
+
+Validation exported to: C:\Users\joako\Downloads\HydrogenAdsorption.jl-main\HydrogenAdsorption.jl-main\HydrogenAdsorption_LTNE\outputs\Busqueda_AX21_N120_20261209_183101\_candidate_SIM_168\validation\LTNE_ax21_1042.0s_tol_1.0e-8_N120_H1.0_Kzs_HTgunn_Eoriginal_Rinternal_Wyagi_kunii_PClocal_ADVnone_EOSreal

@@ -1,0 +1,6 @@
+┌ Warning: Wakao correlation outside original Reynolds range
+│   Re_model = 0.7543736330939947
+└ @ Main C:\Users\joako\Downloads\HydrogenAdsorption.jl-main\HydrogenAdsorption.jl-main\HydrogenAdsorption_LTNE\test\test_model.jl:50
+┌ Warning: Nuske already considers both phase conductivities. Additional intraparticle resistance is an unvalidated sensitivity case.
+└ @ Main C:\Users\joako\Downloads\HydrogenAdsorption.jl-main\HydrogenAdsorption.jl-main\HydrogenAdsorption_LTNE\test\test_model.jl:151
+GKS: could not find font Arial.ttf
