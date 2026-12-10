@@ -1004,4 +1004,4 @@ En general, considero que las respuestas de la IA fueron de buena calidad y que 
 ### Declaración de autoría
 
 Declaro que el texto de esta entrega es de mi autoría, que la información anterior es completa y veraz, y que puedo explicar todo el código entregado.
-**Firma:** Trujillo
+**Firma:** ![Firma](firma/firma.jpeg)
