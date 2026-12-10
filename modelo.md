@@ -1415,7 +1415,7 @@ Estas condiciones permiten representar la transferencia de calor desde ambas fas
 
 La Figura 1 presenta una representación conceptual de los principales mecanismos físicos considerados en el modelo de almacenamiento de hidrógeno mediante adsorción, bajo una formulación de no equilibrio térmico local (LTNE).
 
-![Esquema del modelo físico LTNE](esquema_LTNE_H2.png)
+![Esquema del modelo físico LTNE](Esquema_LTNE_H2.png)
 
 **Figura 1.** Representación esquemática de los mecanismos de transferencia de masa y energía durante el proceso de carga del tanque de almacenamiento de hidrógeno.
 
